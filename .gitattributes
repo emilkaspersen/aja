@@ -1,0 +1,11 @@
+# Enforce LF line endings for all text files (Vercel runs Linux)
+* text=auto eol=lf
+
+# Binary files — no line ending normalization
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.woff binary
+*.woff2 binary

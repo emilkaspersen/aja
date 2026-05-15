@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Soft pink-white background */
+  --bg:           253 249 250;
+  /* Card surfaces */
+  --surface:      255 255 255;
+  /* Subtle pressed/input backgrounds */
+  --elevated:     250 243 245;
+  /* Card borders — warm rose tint */
+  --border:       241 228 231;
+  /* Lyser rød — dusty rose-red accent */
+  --accent:       210 105 120;
+  /* Very light rose tint for accent backgrounds */
+  --accent-light: 253 232 236;
+  /* Deep warm text */
+  --fg:           30 20 22;
+  /* Secondary text */
+  --muted:        130 110 115;
+  /* Placeholder / subtle text */
+  --dimmed:       185 168 172;
+  /* Sage green — positive progression */
+  --success:      100 160 125;
+  /* Light sage tint */
+  --success-light: 232 247 238;
+}
+
+html,
+body {
+  background-color: rgb(253 249 250);
+  color: rgb(30 20 22);
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI',
+    Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+/* Safe area for notched phones */
+.safe-top    { padding-top: env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+
+/* Remove number input spinners */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] { -moz-appearance: textfield; }
+
+/* Momentum scrolling on iOS */
+.momentum-scroll { -webkit-overflow-scrolling: touch; }
+
+@layer utilities {
+  .tap-highlight-none { -webkit-tap-highlight-color: transparent; }
+}

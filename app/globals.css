@@ -3,34 +3,34 @@
 @tailwind utilities;
 
 :root {
-  /* Soft pink-white background */
-  --bg:           253 249 250;
-  /* Card surfaces */
-  --surface:      255 255 255;
-  /* Subtle pressed/input backgrounds */
-  --elevated:     250 243 245;
-  /* Card borders — warm rose tint */
-  --border:       241 228 231;
-  /* Lyser rød — dusty rose-red accent */
-  --accent:       210 105 120;
-  /* Very light rose tint for accent backgrounds */
-  --accent-light: 253 232 236;
-  /* Deep warm text */
-  --fg:           30 20 22;
-  /* Secondary text */
-  --muted:        130 110 115;
-  /* Placeholder / subtle text */
-  --dimmed:       185 168 172;
-  /* Sage green — positive progression */
-  --success:      100 160 125;
-  /* Light sage tint */
-  --success-light: 232 247 238;
+  /* Klart lyserød baggrund */
+  --bg:            252 220 230;
+  /* Lyserøde kort */
+  --surface:       255 238 244;
+  /* Dybere lyserød til input/knapper */
+  --elevated:      248 205 220;
+  /* Klart lyserøde kanter */
+  --border:        234 168 188;
+  /* Dyb rosa-rød accent til knapper og highlights */
+  --accent:        196 55 82;
+  /* Lys accent-baggrund */
+  --accent-light:  249 200 215;
+  /* Mørk rose-sort tekst */
+  --fg:            40 12 22;
+  /* Sekundær tekst */
+  --muted:         150 80 105;
+  /* Placeholder tekst */
+  --dimmed:        200 145 165;
+  /* Sage-grøn til positiv fremgang */
+  --success:       85 152 108;
+  /* Lys sage-tint */
+  --success-light: 220 244 230;
 }
 
 html,
 body {
-  background-color: rgb(253 249 250);
-  color: rgb(30 20 22);
+  background-color: rgb(252 220 230);
+  color: rgb(40 12 22);
   font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI',
     Roboto, sans-serif;
   -webkit-tap-highlight-color: transparent;
